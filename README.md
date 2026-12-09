@@ -12,7 +12,7 @@ I build web applications and keep IT systems reliable: **Next.js, TypeScript and
 
 | Area | Technologies | Evidence |
 |---|---|---|
-| Fullstack web | Next.js, React, TypeScript (strict), Tailwind CSS | [AI Operations Hub](https://github.com/vidal-renao/ai-operations-hub), [HelpDesk AI](https://github.com/vidal-renao/ticket-system), [Portfolio](https://github.com/vidal-renao/vidal-pro-portfolio) |
+| Fullstack web | Next.js, React, TypeScript (strict), Tailwind CSS | [AI Operations Hub](https://github.com/vidal-renao/ai-operations-hub), [HelpDesk AI](https://github.com/vidal-renao/helpdesk-ai-ticket-system), [Portfolio](https://github.com/vidal-renao/vidal-pro-portfolio) |
 | Data and security | Supabase (Auth, PostgreSQL, Row Level Security), Drizzle, Zod, next-intl | [Plataforma CH MVP](https://github.com/vidal-renao/plataforma-ch-mvp), [AI Operations Hub](https://github.com/vidal-renao/ai-operations-hub) |
 | AI automation | Anthropic and OpenAI APIs, MCP servers, n8n, RAG with pgvector | [FlowPilot AI](https://github.com/vidal-renao/flowpilot-ai), [Core Agent Engine](https://github.com/vidal-renao/core-agent-engine), [HelpDesk MCP](https://github.com/vidal-renao/vidal-helpdesk-mcp) |
 | API integration | WhatsApp, document OCR, Microsoft Graph | [Invoice Auto](https://github.com/vidal-renao/invoice-auto), [WAAI SaaS](https://github.com/vidal-renao/waai-saas) |
@@ -27,7 +27,7 @@ I build web applications and keep IT systems reliable: **Next.js, TypeScript and
 | **[AI Operations Hub](https://github.com/vidal-renao/ai-operations-hub)** | Multi-tenant operations platform with industry templates, activatable modules, RBAC and ambient AI. | Next.js 15 · Supabase RLS · pgvector · Drizzle |
 | **[FlowPilot AI](https://github.com/vidal-renao/flowpilot-ai)** | SaaS for Swiss and Liechtenstein SMEs that automates document and lead intake with n8n, webhooks and AI, with human review. In development. | Next.js · Supabase · n8n |
 | **[Plataforma CH MVP](https://github.com/vidal-renao/plataforma-ch-mvp)** | Administrative orientation tool for Basel-Stadt (MVP, not legal advice) with Row Level Security tested against real JWTs. | Next.js 15 · Supabase · Playwright · Vitest |
-| **[HelpDesk AI](https://github.com/vidal-renao/ticket-system)** | Multi-tenant helpdesk with role-based portals and AI-assisted ticket triage. | Next.js · TypeScript · Supabase |
+| **[HelpDesk AI](https://github.com/vidal-renao/helpdesk-ai-ticket-system)** | Multi-tenant helpdesk with role-based portals and AI-assisted ticket triage. | Next.js · TypeScript · Supabase |
 | **[Portfolio](https://github.com/vidal-renao/vidal-pro-portfolio)** | Multilingual site with documented Lighthouse and accessibility checks. | Next.js · Playwright · i18n |
 | **[Intune Autopilot Lab](https://github.com/vidal-renao/intune-autopilot-lab)** | Zero-touch device enrollment, compliance and security baseline in a test tenant. | Entra ID · Intune · PowerShell |
 
