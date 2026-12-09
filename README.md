@@ -1,62 +1,49 @@
-# Vidal Reñao Lopelo
+# Vidal Reñao Lopelo — Fullstack Software Developer | AI Automation & Web SEO
 
-### IT Systems Administrator & Full-Stack Developer
+## Fullstack Software Developer & Cloud/SysAdmin · Basel, Switzerland
 
-I help keep IT systems reliable and build web applications that simplify everyday work.
+I build web applications and keep IT systems reliable: **Next.js, TypeScript and Supabase** on the development side, **Microsoft 365, Entra ID, Intune and PowerShell** on the systems side. I am looking for a **permanent role** in Switzerland.
 
-**Based in Basel · Open to permanent IT Systems or Full-Stack roles in Switzerland**
+[Portfolio](https://vidal-pro-portfolio.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/vidalrenao/) · [Selected projects](#selected-projects)
 
-[Portfolio](https://vidal-pro-portfolio.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/vidalrenao/) · [Projects](#selected-projects)
+> **Keywords / Palabras clave:** Software Developer · Fullstack Developer · Web Developer · Desarrollo Web · Página Web · Cloud & SysAdmin · AI Automation · Automatización con IA · Agentes IA · SEO Técnico · Web Performance · API Integration · SaaS
 
-## What I bring
+## What I work with
 
-- **IT operations:** enterprise service desk, second- and third-level support, Microsoft 365, Active Directory, Windows/Linux, networking and virtualization.
-- **Modern workplace:** hands-on labs with Entra ID, Intune, Windows Autopilot, Microsoft Graph and PowerShell.
-- **Full-stack development:** Next.js, React, TypeScript, PostgreSQL and Supabase, with a focus on practical workflows, access control and clear documentation.
-
-My professional background includes IT support and systems administration in enterprise environments. The repositories below show my development work and continuing hands-on learning.
+| Area | Technologies | Evidence |
+|---|---|---|
+| Fullstack web | Next.js, React, TypeScript (strict), Tailwind CSS | [AI Operations Hub](https://github.com/vidal-renao/ai-operations-hub), [HelpDesk AI](https://github.com/vidal-renao/ticket-system), [Portfolio](https://github.com/vidal-renao/vidal-pro-portfolio) |
+| Data and security | Supabase (Auth, PostgreSQL, Row Level Security), Drizzle, Zod, next-intl | [Plataforma CH MVP](https://github.com/vidal-renao/plataforma-ch-mvp), [AI Operations Hub](https://github.com/vidal-renao/ai-operations-hub) |
+| AI automation | Anthropic and OpenAI APIs, MCP servers, n8n, RAG with pgvector | [FlowPilot AI](https://github.com/vidal-renao/flowpilot-ai), [Core Agent Engine](https://github.com/vidal-renao/core-agent-engine), [HelpDesk MCP](https://github.com/vidal-renao/vidal-helpdesk-mcp) |
+| API integration | WhatsApp, document OCR, Microsoft Graph | [Invoice Auto](https://github.com/vidal-renao/invoice-auto), [WAAI SaaS](https://github.com/vidal-renao/waai-saas) |
+| Quality | Vitest, Playwright, GitHub Actions, Lighthouse reports | [Plataforma CH MVP](https://github.com/vidal-renao/plataforma-ch-mvp), [Portfolio](https://github.com/vidal-renao/vidal-pro-portfolio) |
+| Technical SEO and web performance | Metadata, JSON-LD, sitemap, multilingual routing | [Portfolio](https://github.com/vidal-renao/vidal-pro-portfolio), [D'NAMAR website](https://www.dnamar.ch) |
+| Cloud and SysAdmin | Microsoft 365, Entra ID, Intune, Windows Autopilot, PowerShell, Terraform, Azure | [Intune Autopilot Lab](https://github.com/vidal-renao/intune-autopilot-lab), [Alpenlogik Infra](https://github.com/vidal-renao/alpenlogik-infra) |
 
 ## Selected projects
 
-| Project | What to explore | Status |
+| Project | What it shows | Stack |
 |---|---|---|
-| **[Professional portfolio](https://github.com/vidal-renao/vidal-pro-portfolio)** | Multilingual Next.js portfolio connecting my experience, projects and qualifications. [Visit in English](https://vidal-pro-portfolio.vercel.app/en). | Published website |
-| **[JobPilot AI](https://jobpilot-ai-lake.vercel.app/install?lang=en)** | My job-search application: collects offers, explains profile fit using rules, prepares editable CVs and cover letters in EN/DE/ES, and tracks applications. I built the initial version in three days. | Personal-use application · private source |
-| **[HelpDesk AI](https://github.com/vidal-renao/ticket-system)** | Helpdesk project with tenant separation, role-based portals and AI-assisted ticket triage. See its README for implemented controls and remaining production gates. | Controlled demo |
-| **[D'NAMAR GmbH](https://github.com/vidal-renao/limpiezas-najip-maritza)** | Trilingual corporate website for a cleaning company in Basel. [Visit website](https://www.dnamar.ch). | Published client website |
+| **[AI Operations Hub](https://github.com/vidal-renao/ai-operations-hub)** | Multi-tenant operations platform with industry templates, activatable modules, RBAC and ambient AI. | Next.js 15 · Supabase RLS · pgvector · Drizzle |
+| **[FlowPilot AI](https://github.com/vidal-renao/flowpilot-ai)** | SaaS for Swiss and Liechtenstein SMEs that automates document and lead intake with n8n, webhooks and AI, with human review. In development. | Next.js · Supabase · n8n |
+| **[Plataforma CH MVP](https://github.com/vidal-renao/plataforma-ch-mvp)** | Administrative orientation tool for Basel-Stadt (MVP, not legal advice) with Row Level Security tested against real JWTs. | Next.js 15 · Supabase · Playwright · Vitest |
+| **[HelpDesk AI](https://github.com/vidal-renao/ticket-system)** | Multi-tenant helpdesk with role-based portals and AI-assisted ticket triage. | Next.js · TypeScript · Supabase |
+| **[Portfolio](https://github.com/vidal-renao/vidal-pro-portfolio)** | Multilingual site with documented Lighthouse and accessibility checks. | Next.js · Playwright · i18n |
+| **[Intune Autopilot Lab](https://github.com/vidal-renao/intune-autopilot-lab)** | Zero-touch device enrollment, compliance and security baseline in a test tenant. | Entra ID · Intune · PowerShell |
 
-JobPilot keeps the final decision with the user: documents and outgoing applications require review. Its current multi-user design keeps individual profiles separate; shared company workspaces are a possible future extension.
+Each repository states its own scope and limits. The labs are learning environments, not production deployments.
 
-## IT systems & automation labs
+## More work
 
-| Repository | Scope |
-|---|---|
-| **[M365 Graph Dashboard](https://github.com/vidal-renao/m365-graph-dashboard)** | Microsoft Graph, OAuth/MSAL and Microsoft 365 data access. |
-| **[Graph Employee Onboarding](https://github.com/vidal-renao/graph-employee-onboarding)** | PowerShell CSV validation, dry-run onboarding, logs and reports. Live Graph provisioning is not implemented. |
-| **[Intune Autopilot Lab](https://github.com/vidal-renao/intune-autopilot-lab)** | Device enrollment, configuration, compliance policies and Autopilot workflow documentation. |
-| **[Hybrid Identity & Ticket Automation](https://github.com/vidal-renao/hybrid-identity-ticket-automation)** | Reference lab documenting identity and ticket workflows. Flow JSON is a documentation template. |
-| **[M365 Enterprise Lab](https://github.com/vidal-renao/m365-enterprise-lab)** | Work in progress covering identity and device administration. |
-| **[HelpDesk MCP](https://github.com/vidal-renao/vidal-helpdesk-mcp)** | MCP integration for the HelpDesk project. |
+[Core Agent Engine](https://github.com/vidal-renao/core-agent-engine) (code quality gate with Claude agents) · [HelpDesk MCP](https://github.com/vidal-renao/vidal-helpdesk-mcp) · [Invoice Auto](https://github.com/vidal-renao/invoice-auto) · [WAAI SaaS](https://github.com/vidal-renao/waai-saas) · [Alpenlogik Infra](https://github.com/vidal-renao/alpenlogik-infra) (Terraform, OIDC, Azure Container Apps) · [Graph Employee Onboarding](https://github.com/vidal-renao/graph-employee-onboarding) (PowerShell, dry-run) · [M365 Graph Dashboard](https://github.com/vidal-renao/m365-graph-dashboard) · [SolarPilot](https://github.com/vidal-renao/solarpilot) · [Aura AI](https://github.com/vidal-renao/aura-ai) · [MatchPoint AI](https://github.com/vidal-renao/matchpoint-ai)
 
-These are learning and demonstration environments. Their documentation describes the implementation scope and prerequisites.
+## Background
 
-## More development work
+- Enterprise IT support and systems administration; ASIR (2014) and DAI (2011) higher vocational diplomas.
+- Cisco Networking Academy course work (CCNA Discovery). This is course training, not a professional certification.
+- **Languages:** Spanish (native) · English (C1) · German (B2 course in progress, daily use).
 
-[Invoice Auto](https://github.com/vidal-renao/invoice-auto) · [SolarPilot](https://github.com/vidal-renao/solarpilot) · [Aura AI](https://github.com/vidal-renao/aura-ai) · [WAAI SaaS](https://github.com/vidal-renao/waai-saas) · [Website demos](https://github.com/vidal-renao/website-demos)
+## Contact
 
-See each repository for its current scope, setup instructions and limitations.
-
-## Education & continuing learning
-
-- Higher Vocational Diploma in Networked Systems Administration — **ASIR, 2014**.
-- Higher Vocational Diploma in Software Application Development — **DAI, 2011**.
-- **Cisco Networking Academy / CCNA Discovery training**, 2013 and 2017.
-- **BIG School courses:** AI from Zero to Production, AI from Zero to Agents, AI Agent Programming, the New ChatGPT, AI-Assisted Development and Digital Marketing with AI.
-
-**Languages:** Spanish (native) · English (C1) · German (B2).
-
-## Let's connect
-
-I'm looking for a permanent role where I can contribute to reliable IT operations or practical full-stack products. I also welcome selected business automation and web development projects.
-
-[Explore my portfolio](https://vidal-pro-portfolio.vercel.app/en) · [Contact me on LinkedIn](https://www.linkedin.com/in/vidalrenao/)
+Open to permanent Fullstack Developer or IT Systems roles in Switzerland. Occasionally available for selected web and automation projects.
+[Portfolio](https://vidal-pro-portfolio.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/vidalrenao/)
